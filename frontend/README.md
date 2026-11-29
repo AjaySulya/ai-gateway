@@ -30,21 +30,24 @@ Use a separate virtual environment from the gateway's. Reflex pulls in its own F
 |---|---|
 | Gateway | 8000 |
 | Console (browser) | 3000 |
-| Console's own backend | 8001 |
+| Console's own backend | 8080 |
 
-Reflex normally uses 8000 for its backend, which is the gateway's port, so `rxconfig.py` moves it to 8001.
+In development, Reflex uses port 3000 for the browser UI and 8080 for its backend. In production, Reflex serves both through one port; `rxconfig.py` uses Render's `PORT` value for that listener.
 
 ## Configuration
 
 | Variable | Default | Purpose |
 |---|---|---|
 | `GATEWAY_URL` | `http://localhost:8000` | Where the console finds the gateway |
+| `REFLEX_API_URL` | `http://localhost:8080` | URL the browser uses to reach the console's Reflex backend |
 
 ```bash
 GATEWAY_URL=http://localhost:8000 reflex run
 ```
 
-The browser only talks to the console's own backend. The console calls the gateway from the server side, so you don't need CORS settings on the gateway.
+The browser connects to the console's Reflex backend at `REFLEX_API_URL`. The console backend calls the gateway from the server side using `GATEWAY_URL`, so you don't need CORS settings on the gateway. If the console backend is hosted at a different address (for example, in a split deployment), set `REFLEX_API_URL` to its browser-reachable URL. The Render Blueprint adds the console as a second web service and fills `GATEWAY_URL` from the gateway service's public URL.
+
+For the gateway's Render environment, provide production connection URLs for `DATABASE_URL` and `REDIS_URL`. The local `.env` values point to localhost and are only for development. A Neon connection uses the `postgresql+asyncpg://` scheme (with Neon TLS options, such as `?ssl=require`); an Upstash Redis TLS URL uses `rediss://`.
 
 ## First use
 

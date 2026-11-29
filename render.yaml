@@ -21,3 +21,16 @@ services:
         sync: false
       - key: GEMINI_API_KEY
         sync: false
+  - type: web
+    name: ai-gateway-console
+    runtime: docker
+    plan: free
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: ./frontend
+    healthCheckPath: /_health
+    envVars:
+      - key: GATEWAY_URL
+        fromService:
+          name: ai-gateway
+          type: web
+          envVarKey: RENDER_EXTERNAL_URL

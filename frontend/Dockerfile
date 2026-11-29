@@ -12,8 +12,6 @@ RUN pip install -r requirements.txt
 
 COPY . .
 
-RUN reflex init
-
-EXPOSE 8080
+EXPOSE 10000
 
 CMD ["reflex", "run", "--env", "prod"]

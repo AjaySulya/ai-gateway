@@ -14,4 +14,4 @@ COPY . .
 
 EXPOSE 10000
 
-CMD ["reflex", "run", "--env", "prod"]
+CMD ["sh", "-c", "reflex run --env prod --frontend-port ${PORT:-10000} --backend-host 0.0.0.0"]

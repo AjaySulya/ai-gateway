@@ -14,10 +14,10 @@ RUN pip install -r requirements.txt
 
 COPY . .
 
-# Compile the SPA and its static assets into the image. Reflex production uses
-# these same artifacts when the container starts, so Render doesn't need to
-# install/build the frontend as part of its first live startup.
-RUN reflex export --frontend-only --no-zip --env prod --ssr --loglevel debug
+# Compile the SPA assets into the image without route prerendering. Reflex still
+# compiles on startup, but production startup no longer fetches each route to
+# prerender it (the step that was timing out on Render).
+RUN reflex export --frontend-only --no-zip --env prod --no-ssr --loglevel debug
 
 EXPOSE 10000
 

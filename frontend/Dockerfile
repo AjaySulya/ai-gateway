@@ -7,16 +7,17 @@ RUN apt-get update && apt-get install -y curl unzip && \
 
 WORKDIR /app
 ENV PORT=10000 \
-    NPM_CONFIG_LEGACY_PEER_DEPS=true
+    NPM_CONFIG_LEGACY_PEER_DEPS=true \
+    REFLEX_SSR=false
 
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 
 COPY . .
 
-# Compile the SPA assets into the image without route prerendering. Reflex still
-# compiles on startup, but production startup no longer fetches each route to
-# prerender it (the step that was timing out on Render).
+# Set REFLEX_SSR=false for both this export and the later `reflex run` process.
+# The export flag alone only affects the export process; Reflex otherwise
+# defaults to prerendering in production during its startup compile.
 RUN reflex export --frontend-only --no-zip --env prod --no-ssr --loglevel debug
 
 EXPOSE 10000

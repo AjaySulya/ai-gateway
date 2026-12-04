@@ -16,5 +16,9 @@ config = rx.Config(
     ),
     frontend_port=frontend_port,
     backend_port=backend_port,
+    # Give the production static-page pass room on Render's small build runners.
+    static_page_generation_timeout=120,
+    hydrate_fallback="ai_gateway_ui.components.prerender_fallback",
+    plugins=[rx.plugins.RadixThemesPlugin(theme=rx.theme(accent_color="cyan", gray_color="slate", radius="medium"))],
 )
 

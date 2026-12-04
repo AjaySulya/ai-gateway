@@ -1,0 +1,20 @@
+/* Keep form hints readable on the light, glass-inspired UI surfaces. */
+input::placeholder,
+textarea::placeholder {
+  color: #526873 !important;
+  opacity: 1 !important;
+  -webkit-text-fill-color: #526873;
+}
+
+/* Radix select triggers expose placeholder state as a data attribute. */
+[role="combobox"][data-placeholder],
+.rt-SelectTrigger[data-placeholder] {
+  color: #526873 !important;
+  opacity: 1 !important;
+}
+
+input,
+textarea,
+[role="combobox"] {
+  caret-color: #087f98;
+}

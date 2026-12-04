@@ -1,6 +1,8 @@
 import uuid
+import re
+from datetime import datetime
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Depends, HTTPException, Query, status
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
@@ -10,14 +12,14 @@ from gateway.auth.dependencies import (
     require_team_access,
     require_team_member,
 )
-from gateway.db.models import Agent, Project, Team, UsageRecord, UsageStatus, User
+from gateway.db.models import Agent, Project, Provider, Team, UsageRecord, UsageStatus, User
 from gateway.db.session import get_db
 from gateway.policy.resolution import resolve_effective_policy
 from gateway.policy.schemas import EffectivePolicy
 from gateway.rate_limit.enforcement import get_rate_limit_status
 from gateway.schemas.project import ProjectCreate, ProjectRead, ProjectUpdate
 from gateway.schemas.rate_limit import RateLimitStatus
-from gateway.schemas.usage import UsageSummary
+from gateway.schemas.usage import UsageRecordPage, UsageRecordRead, UsageSummary
 
 router = APIRouter(tags=["projects"])
 
@@ -129,6 +131,104 @@ async def get_project_usage(
         total_input_tokens=int(input_tokens),
         total_output_tokens=int(output_tokens),
     )
+
+
+@router.get("/projects/{project_id}/usage/recent", response_model=UsageRecordPage)
+async def get_recent_project_usage(
+    project_id: uuid.UUID,
+    status_filter: UsageStatus | None = Query(default=None, alias="status"),
+    since: datetime | None = None,
+    until: datetime | None = None,
+    limit: int = Query(default=25, ge=1, le=100),
+    offset: int = Query(default=0, ge=0),
+    db: AsyncSession = Depends(get_db),
+    user: User = Depends(require_project_member),
+):
+    """Paginated, project-authorized request metadata; never exposes prompts or raw errors."""
+    if since is not None and until is not None and since > until:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "since must be before until")
+    filters = [UsageRecord.project_id == project_id]
+    if status_filter is not None:
+        filters.append(UsageRecord.status == status_filter)
+    if since is not None:
+        filters.append(UsageRecord.created_at >= since)
+    if until is not None:
+        filters.append(UsageRecord.created_at <= until)
+    total = await db.scalar(select(func.count(UsageRecord.id)).where(*filters)) or 0
+    result = await db.execute(
+        select(UsageRecord, Provider.name)
+        .outerjoin(Provider, Provider.id == UsageRecord.provider_id)
+        .where(*filters)
+        .order_by(UsageRecord.created_at.desc(), UsageRecord.id.desc())
+        .limit(limit)
+        .offset(offset)
+    )
+    rows = result.all()
+    items = []
+    for row, provider_name in rows:
+        # Stored error details can include upstream text. Return only a safe category.
+        raw = row.error_message or ""
+        match = re.match(r"([a-z][a-z0-9_]{0,40}):", raw)
+        error_code = match.group(1) if match else ("request_failed" if raw else None)
+        items.append(
+            {
+                "id": row.id,
+                "request_id": row.request_id,
+                "created_at": row.created_at,
+                "status": row.status.value,
+                "provider_id": row.provider_id,
+                "provider_name": provider_name,
+                "model_name": row.model_name,
+                "latency_ms": row.latency_ms,
+                "input_tokens": row.input_tokens,
+                "output_tokens": row.output_tokens,
+                "total_tokens": row.total_tokens,
+                "cost_usd": row.cost_usd,
+                "error_code": error_code,
+            }
+        )
+    return UsageRecordPage(items=items, total=total, limit=limit, offset=offset)
+
+
+@router.get(
+    "/projects/{project_id}/usage/recent/{request_id}",
+    response_model=UsageRecordRead,
+)
+async def get_recent_project_usage_detail(
+    project_id: uuid.UUID,
+    request_id: uuid.UUID,
+    db: AsyncSession = Depends(get_db),
+    user: User = Depends(require_project_member),
+):
+    result = await db.execute(
+        select(UsageRecord, Provider.name)
+        .outerjoin(Provider, Provider.id == UsageRecord.provider_id)
+        .where(
+            UsageRecord.project_id == project_id,
+            UsageRecord.request_id == request_id,
+        )
+    )
+    record = result.first()
+    if record is None:
+        raise HTTPException(status.HTTP_404_NOT_FOUND, "Request record not found")
+    row, provider_name = record
+    raw = row.error_message or ""
+    match = re.match(r"([a-z][a-z0-9_]{0,40}):", raw)
+    return {
+        "id": row.id,
+        "request_id": row.request_id,
+        "created_at": row.created_at,
+        "status": row.status.value,
+        "provider_id": row.provider_id,
+        "provider_name": provider_name,
+        "model_name": row.model_name,
+        "latency_ms": row.latency_ms,
+        "input_tokens": row.input_tokens,
+        "output_tokens": row.output_tokens,
+        "total_tokens": row.total_tokens,
+        "cost_usd": row.cost_usd,
+        "error_code": match.group(1) if match else ("request_failed" if raw else None),
+    }
 
 
 @router.get("/projects/{project_id}/rate-limit-status", response_model=list[RateLimitStatus])

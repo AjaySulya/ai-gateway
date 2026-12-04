@@ -37,3 +37,462 @@ add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
 this plugin, add `SitemapPlugin` to the `disable_plugins` list.
 App running at: http://localhost:3000/
 Backend running at: http://0.0.0.0:8080
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 26/25 0:00:00
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 26/25 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 26/25 0:00:00
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: Attempting to send delta to disconnected client 
+'a4533181-8d93-4b6c-a1b8-22d4028308cc'
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 26/25 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Info: Detected changes in package.json.
+
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 28/27 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 28/27 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 28/27 0:00:03
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Info: Detected changes in package.json.
+Dependencies:
+  Added: @radix-ui/react-accordion
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+DeprecationWarning: App(theme=...) has been deprecated in version 0.9.0. 
+configure `rx.plugins.RadixThemesPlugin(theme=...)` in `rxconfig.py` instead. 
+It will be completely removed in 1.0. 
+(.venv\Lib\site-packages\reflex_components_radix\plugin.py:104)
+Compiling: ---------------------------------------- 100% 28/27 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:02
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:02
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:03
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+[ERROR] Unexpected exit from worker-1
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:02
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:02
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:03
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.
+Warning: `reflex_base.plugins.sitemap.SitemapPlugin` plugin is enabled by 
+default, but not explicitly added to the config. If you want to use it, please 
+add it to the `plugins` list in your config inside of `rxconfig.py`. To disable
+this plugin, add `SitemapPlugin` to the `disable_plugins` list.
+Compiling: ---------------------------------------- 100% 29/28 0:00:01
+Info: Preferring npm because reflex.lock/ has package-lock.json and no 
+bun.lock. Run once with REFLEX_USE_NPM=0 to switch this project back to bun.

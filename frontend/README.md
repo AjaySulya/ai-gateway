@@ -1,84 +1,51 @@
-# AI Gateway admin console
+﻿# AI Gateway admin console
 
-A Python-only web UI for the gateway's Control API, built with [Reflex](https://reflex.dev). Manage organizations, teams, projects, agents, providers, models, policies, and API keys, watch usage, and send real requests from the playground.
+The console is a Python [Reflex](https://reflex.dev) application. Its server calls the FastAPI Control API using `GATEWAY_URL`; the browser uses the console origin for Reflex events unless `REFLEX_API_URL` is explicitly set.
 
-It calls the same Control API endpoints you'd hit from Postman. Nothing in the gateway needs to change.
-
-## Run it
-
-The gateway must already be running (default `http://localhost:8000`).
+## Local development
 
 ```bash
 cd frontend
-
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+.venv\\Scripts\\Activate.ps1       # Windows PowerShell
+# source .venv/bin/activate          # macOS/Linux
 pip install -r requirements.txt
-
 reflex run
 ```
 
-Open **http://localhost:3000**.
-
-The first `reflex run` downloads Node and installs the frontend dependencies, which takes a few minutes and needs an internet connection. Later runs start in seconds. Use Python 3.10 or newer.
-
-Use a separate virtual environment from the gateway's. Reflex pulls in its own FastAPI and Pydantic versions, and you don't want them fighting the gateway's.
-
-## Ports
-
-| Service | Port |
-|---|---|
-| Gateway | 8000 |
-| Console (browser) | 3000 |
-| Console's own backend | 8080 |
-
-In development, Reflex uses port 3000 for the browser UI and 8080 for its backend. In production, Reflex serves both through one port; `rxconfig.py` uses Render's `PORT` value for that listener.
+Open http://localhost:3000. The gateway should be reachable at http://localhost:8000. The first run downloads Node/frontend dependencies.
 
 ## Configuration
 
-| Variable | Default | Purpose |
+| Variable | Default | Use |
 |---|---|---|
-| `GATEWAY_URL` | `http://localhost:8000` | Where the console finds the gateway |
-| `REFLEX_API_URL` | `http://localhost:8080` | URL the browser uses to reach the console's Reflex backend |
+| `GATEWAY_URL` | `http://localhost:8000` | Server-side FastAPI address for Control API and chat calls |
+| `REFLEX_API_URL` | `http://localhost:8080` in development | Browser-reachable Reflex event API; in single-port production, localhost is rewritten to the console origin |
+| `PORT` | Reflex defaults | Render public listener; production uses the same port for UI and events |
 
-```bash
-GATEWAY_URL=http://localhost:8000 reflex run
-```
+The Render Blueprint supplies `GATEWAY_URL` from the gateway service's public URL. Keep gateway credentials and provider secrets on the gateway service. Provider `credential_ref` values are environment-variable names, never secret values.
 
-The browser connects to the console's Reflex backend at `REFLEX_API_URL`. The console backend calls the gateway from the server side using `GATEWAY_URL`, so you don't need CORS settings on the gateway. If the console backend is hosted at a different address (for example, in a split deployment), set `REFLEX_API_URL` to its browser-reachable URL. The Render Blueprint adds the console as a second web service and fills `GATEWAY_URL` from the gateway service's public URL.
+## Production / Render
 
-For the gateway's Render environment, provide production connection URLs for `DATABASE_URL` and `REDIS_URL`. The local `.env` values point to localhost and are only for development. A Neon connection uses the `postgresql+asyncpg://` scheme (with Neon TLS options, such as `?ssl=require`); an Upstash Redis TLS URL uses `rediss://`.
+The frontend Docker image uses Python 3.12, Node 22, and the pinned Reflex 0.10 runtime. It exports a production frontend during the image build, then runs Reflex production mode on `0.0.0.0:$PORT`. The Reflex app serves the SPA, event backend, and `/_health` from the same listener. Render's frontend health check is `/_health`.
 
-## First use
+Set `GATEWAY_URL` to a network-reachable gateway address. Set `REFLEX_API_URL` only for a split-origin frontend/backend deployment; it must be reachable from the user's browser, not just from the container.
 
-1. Open the console. On the sign-in page, choose **First-time setup** to create the admin account. This only works while no users exist. Otherwise sign in.
-2. **Workspace**: create an organization, a team, and a project.
-3. **Providers and models**: add a provider (pick a preset), then add a model. The credential field is the *name* of a variable in the gateway's `.env`, like `GROQ_API_KEY`, never the key itself.
-4. **API keys**: issue a key. The console fills it into the playground automatically.
-5. **Playground**: pick a model and send a request.
-6. **Policies**: add rules, then try the example messages in the playground to see a refusal.
+## Features
 
-## Pages
-
-| Page | What it does |
-|---|---|
-| Dashboard | Requests, cost, tokens, success rate, provider health, rate limits, merged policy |
-| Workspace | Create organizations, teams, projects, agents |
-| Providers and models | Add providers and models, see circuit status |
-| Policies | Allowed and denied models, budget, rate limit, injection blocking, PII redaction |
-| API keys | Issue and revoke project keys |
-| Playground | Send a request and see status, latency, reply, and raw JSON |
+- Sign in, bootstrap the first admin, and sign out.
+- Create organizations, teams, projects, and agents.
+- View usage totals, observed provider circuit state, rate-limit status, and effective policy.
+- Create and edit providers and models, including enable/disable and priority. The backend still authorizes writes; provider secrets are configured on the gateway.
+- Create policies at organization, team, project, and agent scopes.
+- Issue and revoke project API keys. The full key is shown once and can be copied into the Playground.
+- Send non-streaming Playground requests and inspect response status, latency, tokens, retry-after, errors, and raw JSON. Manually pasted keys are not verified against the selected project; the gateway derives the project from the key.
+- Browse project-scoped, paginated request records, filter by status/time, and inspect safe metadata. Prompts, responses, and raw stored errors are excluded. The Playground response cannot link to a record because the chat API does not return a stable request ID.
 
 ## Limits
 
-- **No request log.** The Control API has no endpoint that lists individual usage records, so the dashboard shows totals only. A `GET /projects/{id}/usage/recent` endpoint on the gateway would unlock a recent-requests table.
-- **Sign-in lives in server memory.** Restarting `reflex run` signs you out. Tokens last eight hours.
-- **Playground is non-streaming.**
-- **Read-only where the API is read-only.** There are no edit or disable endpoints for providers and models, so the console can't offer them.
-
-## Troubleshooting
-
-- **"Can't reach the gateway"**: start the gateway, or set `GATEWAY_URL`.
-- **Port already in use**: change `frontend_port` or `backend_port` in `rxconfig.py`.
-- **Blank page after an update**: stop the console, delete the `.web` folder, run `reflex run` again.
-- **Errors on first run**: Reflex's API changes between versions. Paste the error with your `pip show reflex` version.
+- Usage totals are all-time; recent request rows are paginated and do not store prompt/response bodies.
+- Sessions live in Reflex state and are lost when the service restarts; gateway access tokens expire after eight hours.
+- Playground responses are non-streaming.
+- Circuit status is a snapshot of observed routing failures, not a live provider probe.
+- Some edits may be denied by the gateway based on the signed-in user's permissions; those backend checks remain authoritative.
